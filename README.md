@@ -54,7 +54,6 @@ Create a `configuration.nix` for your installation USB stick:
   imports = [
     inputs.sbfde.nixosModules.installer
     "${modulesPath}/installer/cd-dvd/installation-cd-minimal.nix"
-    "${modulesPath}/installer/cd-dvd/iso-image.nix"
   ];
   config = {
     time.timeZone = "Europe/Copenhagen";

@@ -3,7 +3,6 @@
   imports = [
     self.nixosModules.installer
     "${modulesPath}/installer/cd-dvd/installation-cd-minimal.nix"
-    "${modulesPath}/installer/cd-dvd/iso-image.nix"
   ];
   config = {
     sbfde.installer = {
