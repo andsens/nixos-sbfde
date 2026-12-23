@@ -163,11 +163,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796831084,
-        "narHash": "sha256-Jnre8Zu1BIKrbtTZIwf9Ik/oDHcuC7nsMW2arYPL61s=",
+        "lastModified": 1797435902,
+        "narHash": "sha256-hHBifq3HzHnR4TKkgAj/26sfnzAfFIr2SGb9StBR4jo=",
         "owner": "andsens",
         "repo": "nixos-qemu-vm",
-        "rev": "aa3b95478e073e988c5477b3b25db7e12c9ada50",
+        "rev": "6608b82a6b0a4e4704f259e220cdb66df336ac77",
         "type": "github"
       },
       "original": {
